@@ -1,41 +1,82 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
-/.pnp
+# Dependencies
+node_modules/
+.pnp
 .pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+jspm_packages/
+bower_components/
 
-# testing
-/coverage
+# Next.js
+.next/
+out/
+build/
+.vercel/
 
-# next.js
-/.next/
-/out/
+# Other frameworks
+.nuxt/
+.output/
+dist/
+.svelte-kit/
+.astro/
+.vuepress/dist/
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+.nx/cache/
 
-# production
-/build
+# Environment variables
+.env
+.env.*
+!.env.example
 
-# misc
-.DS_Store
-*.pem
-
-# debug
+# Logs
+logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# Testing and coverage
+coverage/
+*.lcov
+.nyc_output/
 
-# vercel
-.vercel
-
-# typescript
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Runtime files
+pids/
+*.pid
+*.pid.lock
+*.seed
+
+# Build artifacts
+lib-cov/
+build/Release/
+
+# Package managers
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Miscellaneous
+.DS_Store
+*.pem
+*.tgz
+.grunt/
+.fusebox/
+.dynamodb/
+.firebase/
+.serverless/
+.tern-port
+
+# IDE
+.vscode-test/
